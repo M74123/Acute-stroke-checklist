@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>IV thrombolysis stroke code checklist</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#07565b">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Stroke tPA">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1617);--ink:light-dark(#10201f,#e9f3f2);--mut:light-dark(#4b5f5e,#a3b9b7);--line:light-dark(#c9d6d5,#2c4143);--zone:light-dark(#eaf3f2,#142527);--teal:#07565b;--acc:light-dark(#07565b,#7fd3d3);--red:#b3201b;--amb:#ffc93d;--grn:#0b6b3a;--redz:light-dark(#fde9e7,#3a1513);--ambz:light-dark(#fff3cf,#382c0a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:104px}
+h1,h2,h3,p{margin:0}h2{font-size:25px;line-height:1.15}h3{font-size:18px}
+section{padding:26px 16px;border-bottom:1px solid var(--line)}section>*,header>*{max-width:760px;margin-inline:auto}
+.src{font-size:13.5px;color:var(--mut);margin-top:10px}
+button,input,select{font:inherit;font-size:17px;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--amb);outline-offset:2px}
+.btn{min-height:48px;padding:8px 16px;border:2px solid var(--acc);border-radius:8px;background:none;font-weight:700;color:var(--acc)}
+.btn[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{background:var(--teal);color:#fff;padding:20px 16px 18px}h1{font-size:32px;line-height:1.05}
+header p{margin-top:6px}
+.in{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.in label{font-weight:700;font-size:15px}.in input{display:block;width:100%;height:52px;margin-top:4px;padding:0 12px;border:0;border-radius:8px;background:#fff;color:#10201f;color-scheme:light;font-size:20px}
+#clock{margin-top:12px;font-size:19px;font-weight:700;min-height:28px}
+nav{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--line);display:flex;justify-content:center}
+nav a{flex:1;max-width:190px;text-align:center;padding:13px 2px;color:var(--acc);font-weight:700;text-decoration:none;font-size:16px}
+</style>
+<header><h1>IV thrombolysis checklist</h1><p>Adults with suspected acute ischemic stroke</p>
+<div class="in"><label for="lkw">Last known well<input id="lkw" type="time"></label><label for="wt">Weight (kg)<input id="wt" type="number" inputmode="decimal" min="20" max="300" placeholder="e.g. 72"></label></div>
+<p id="clock" aria-live="polite"></p><p id="net" style="font-size:14px"></p></header>
+<nav><a href="#check">Check</a><a href="#dose">Dose</a><a href="#counsel">Counsel</a><a href="#after">After</a></nav>
+
+<style>
+fieldset{border:0;padding:0;margin-top:18px}legend{font-weight:700;font-size:18px;padding:0;margin-bottom:8px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.it{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:12px;border-top:1px solid var(--line);cursor:pointer;align-items:start}
+.it input{width:26px;height:26px;margin:0;accent-color:var(--teal)}.it b{display:block;line-height:1.3}.it small{font-size:15px;color:var(--mut);display:block}
+.list{margin-top:12px;border-bottom:1px solid var(--line)}
+.abs .it:has(:checked){background:var(--redz)}.abs input{accent-color:var(--red)}
+.rel .it:has(:checked){background:var(--ambz)}.need .it:has(:checked){background:var(--zone)}
+.done{width:100%;margin-top:14px}details{margin-top:12px;background:var(--zone);border-radius:8px;padding:0 14px}summary{min-height:48px;padding:12px 0;font-weight:700;cursor:pointer}details ul,.ok{padding-left:20px;margin:0 0 14px}li{margin:5px 0}
+.warn{background:var(--ambz);padding:12px 14px;border-radius:8px;margin-top:12px;font-size:15.5px}
+</style>
+<section id="check"><h2>Confirm eligibility</h2>
+<fieldset><legend>Is the deficit disabling?</legend><div class="row" id="dis"><button class="btn" data-v="yes">Yes, disabling</button><button class="btn" data-v="no">No, mild</button></div></fieldset>
+<details><summary>What counts as disabling (NIHSS 0–5)</summary><p>If the deficit persisted, could they still bathe, walk, toilet, eat or return to work?</p><p style="margin-top:10px"><b>Usually disabling</b></p><ul><li>Complete hemianopsia (vision ≥2)</li><li>Severe aphasia (language ≥2)</li><li>Severe hemi-attention, or extinction to more than one modality (≥2)</li><li>Weakness limiting sustained effort against gravity (motor ≥2)</li><li>Cannot walk, even with a total NIHSS of 2</li></ul><p><b>May not be disabling</b></p><ul><li>Isolated mild aphasia with meaningful communication</li><li>Isolated facial droop</li><li>Mild cortical hand weakness, hemimotor, hemisensory or sensorimotor loss</li><li>Mild hemiataxia, still walking</li></ul><p class="src" style="padding-bottom:12px">Table 4, p. e355; §4.6.1, p. e354</p></details>
+<fieldset><legend>Which treatment window?</legend><select id="win" class="btn" style="width:100%;background:var(--bg)"><option value="">Choose window</option><option value="std">Within 4.5 h of last known well</option><option value="mri">Unknown onset, within 4.5 h of recognition + MRI mismatch</option><option value="perf">4.5–9 h, or wake-up within 9 h of sleep midpoint + penumbra, no EVT</option><option value="lvo">4.5–24 h, LVO + penumbra, cannot get EVT</option><option value="none">None of these</option></select><p class="src" id="winnote"></p></fieldset>
+<div class="list need" id="need"></div>
+<p class="src">AHA acute stroke 2026.pdf: §4.6.1 and §4.6.3, p. e353–e354, e359; BP §4.3, p. e350.</p></section>
+
+<section id="absolute"><h2>Absolute contraindications</h2><p>Tap any that is present.</p><div class="list abs" id="abs"></div><button class="btn done" id="absr">I checked all: none present</button>
+<p class="src">AHA acute stroke 2026.pdf, Table 8, p. e364–e367, checked line by line against the corrected journal version on 30 December 2026.</p></section>
+<section id="relative"><h2>Relative contraindications</h2><p>Tap any that is present. Weigh individually; these do not rule out treatment.</p><div class="list rel" id="rel"></div><button class="btn done" id="relr">I reviewed the whole list</button></section>
+<section id="fine"><h2>Not a reason to withhold</h2><p>Benefit generally outweighs bleeding risk.</p><ul class="ok" style="margin-top:10px"><li>Single or dual antiplatelet therapy (p. e353)</li><li>1–10 known microbleeds; do not get an MRI to look for them (p. e353)</li><li>Mild to moderate early ischemic change on CT (p. e353)</li><li>Sickle cell disease (p. e362)</li><li>Planned thrombectomy: give IVT and do not wait for a response (p. e368)</li><li>Extracranial cervical dissection *</li><li>Extra-axial neoplasm *</li><li>Unruptured intracranial aneurysm *</li><li>Moyamoya disease *</li><li>Stroke during an angiographic procedure *</li><li>Remote GI/GU bleeding or remote MI *</li><li>Recreational drug use *</li><li>Possible stroke mimic, if no absolute contraindication *</li></ul><p class="src">* Table 8. Others: AHA acute stroke 2026.pdf, §4.6.1, §4.6.5 and §4.7.1.</p></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:14px}.drug{background:var(--zone);border-radius:10px;padding:16px}.big{font-size:42px;font-weight:700;line-height:1.1;color:var(--acc);margin:6px 0}
+</style>
+<section id="dose"><h2>Dose</h2><div class="two"><div class="drug"><h3>Tenecteplase</h3><p class="big" id="tnk">–</p><p id="tnkd">Enter weight above</p></div><div class="drug"><h3>Alteplase</h3><p class="big" id="alt">–</p><p id="altd">Enter weight above</p></div></div>
+<p style="margin-top:14px">Either agent is recommended within 4.5 h. Tenecteplase 0.4 mg/kg is not recommended.</p>
+<p class="src">AHA acute stroke 2026.pdf: §4.6.2, p. e357; Table 7, p. e358. Tenecteplase uses the guideline's 10 kg bands. Double-check against your pharmacy protocol.</p></section>
+
+<style>
+.say{font-size:20px;line-height:1.4;background:var(--teal);color:#fff;border-radius:10px;padding:18px;margin-top:14px}
+.kf{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:center}.kf b{font-size:32px;line-height:1;color:var(--acc)}.kf.r b{color:light-dark(#b3201b,#ff9d94)}.kf p{font-size:16px}
+.tr{margin-top:22px}.bar{display:grid;grid-template-columns:86px 1fr 58px;gap:8px;align-items:center;margin-top:6px;font-size:15px}.bar i{display:block;height:20px;border-radius:3px;background:light-dark(#8fa5a4,#5d7776)}.bar.t i{background:light-dark(#07565b,#7fd3d3)}.bar.b i{background:light-dark(#b3201b,#ff7f74)}
+</style>
+<section id="counsel"><h2>Counseling: the earlier, the bigger the benefit</h2>
+<p class="say" id="say"></p>
+<div id="main"></div>
+<p class="src">Pooled data from 9 alteplase trials, 6,756 patients: Emberson 2014, <a href="https://doi.org/10.1016/S0140-6736(14)60584-5" style="color:inherit">Lancet</a>. Little or no disability means mRS 0–1 at 3–6 months. Bleeding and death figures cover all treatment times in those trials, including after 4.5 h. The difference in overall death was not statistically significant (HR 1.11, 95% CI 0.99–1.25).</p>
+<div style="margin-top:14px"><div class="kf r"><b>2.9%</b><p><strong>Symptomatic hemorrhage in routine US practice</strong>, not on antiplatelets. <strong>3.8%</strong> on one antiplatelet, <strong>4.1%</strong> on two. 321,819 patients: Peng 2024, <a href="https://doi.org/10.1001/jamaneurol.2024.1312" style="color:inherit">JAMA Neurol</a>.</p></div>
+<div class="kf r"><b>0.5%</b><p><strong>Symptomatic hemorrhage in stroke mimics</strong>. Tsivgoulis 2015, <a href="https://doi.org/10.1161/STROKEAHA.115.009012" style="color:inherit">Stroke</a>.</p></div>
+<div class="kf"><b>+3%</b><p><strong>Tenecteplase versus alteplase:</strong> about 3 more in 100 with little or no disability; similar symptomatic hemorrhage and death. 11 trials: Palaiodimou 2024, <a href="https://doi.org/10.1212/WNL.0000000000209903" style="color:inherit">Neurology</a>.</p></div></div>
+<h3 style="margin-top:26px">Late or unknown onset, selected by imaging</h3><p class="src" style="margin-top:4px">Little or no disability means mRS 0–1 at 90 days.</p><div id="trials"></div>
+<h3 style="margin-top:26px">Mild, non-disabling stroke</h3><p>No benefit shown: little or no disability in 78.2% with alteplase and 81.5% with aspirin, with symptomatic hemorrhage in 3.2% and 0%. PRISMS, stopped early: <a href="https://doi.org/10.1001/jama.2018.8496" style="color:inherit">JAMA 2018</a>.</p>
+<h3 style="margin-top:22px">If the patient cannot consent</h3><p>When no representative is immediately available, it is justified to proceed in an otherwise eligible adult with disabling deficits. (p. e354)</p>
+<p class="src">Trial figures were checked against the published abstracts on PubMed. The spoken script is a plain-language paraphrase, not guideline text.</p></section>
+
+<section id="after"><h2>After the bolus</h2><ul class="ok" style="margin-top:12px"><li><b>BP below 180/105</b> for at least 24 h. If above, check more often and give antihypertensives. Do not aim for systolic below 140: no added benefit in mild to moderate stroke.</li><li><b>BP and neuro checks</b> every 15 min for 2 h, every 30 min for 6 h, then hourly to 24 h</li><li>Admit to ICU or stroke unit</li><li>Delay NG tube, bladder catheter and arterial line if safe</li><li>CT or MRI at 24 h before starting antiplatelets or anticoagulants. Earlier antiplatelets are of uncertain risk; they might be considered only for a compelling reason (COR 2b).</li><li>Thrombectomy candidate: go straight on, do not wait to see a response</li><li>Glucose: treat below 60 mg/dL; aim for 140–180 if persistently high</li><li>Fever: treat to normal temperature and look for a source</li></ul><p class="src">AHA acute stroke 2026.pdf: §4.3, p. e350; §4.4–4.5, p. e352; Table 7, p. e358; §4.7.1, p. e368; §4.8, p. e378. The guideline does not name a preferred BP drug: use your hospital protocol.</p>
+<details open><summary>Severe headache, nausea, vomiting, acute hypertension or worse exam</summary><ul><li>Stop alteplase, or tenecteplase if still being pushed. Emergency non-contrast head CT.</li><li>CBC, PT/INR, aPTT, fibrinogen, type and cross-match</li></ul><p><b>If symptomatic intracranial bleeding</b></p><ul><li>Cryoprecipitate 10 U over 10–30 min to keep fibrinogen ≥150 mg/dL</li><li>Tranexamic acid 1000 mg IV over 10 min, <b>or</b> ε-aminocaproic acid 4–5 g over 1 h then 1 g IV until bleeding is controlled</li><li>Hematology and neurosurgery as needed; manage BP, ICP, CPP, MAP, temperature and glucose</li></ul><p class="src" style="padding-bottom:12px">Table 5, p. e355; Table 7, p. e358</p></details>
+<details open><summary>Tongue, lip or throat swelling</summary><ul><li>Protect the airway. Larynx, palate, floor of mouth or oropharynx, or progression within 30 min: higher intubation risk.</li><li>Stop alteplase; hold ACE inhibitors</li><li>Methylprednisolone 125 mg IV</li><li>Diphenhydramine 50 mg IV</li><li>Famotidine 20 mg IV or ranitidine 50 mg IV</li><li>If worsening: epinephrine 0.1% (1 mg/mL), 0.3 mL IM</li><li>If intubating: awake fiberoptic is optimal. Nasal route risks epistaxis.</li></ul><p class="src" style="padding-bottom:12px">Table 6, p. e355, which also covers icatibant and C1 esterase inhibitor</p></details>
+<p class="src">Content checked 30 December 2026 against the 2026 AHA/ASA guideline and its July 2026 corrections. An offline copy does not update itself: check for newer guidance.</p><p class="src">Decision support for clinicians. It does not replace clinical judgment or your hospital protocol. Entries stay on this phone; no patient identifiers are needed.</p>
+<button class="btn done" id="reset">Clear for next patient</button></section>
+
+<style>
+#v{position:fixed;inset:auto 0 0;z-index:4;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:#25383a;color:#fff;min-height:76px}#v>div{max-width:760px;margin:auto}#v b{display:block;font-size:20px;line-height:1.2}#v span{font-size:15px;line-height:1.3;display:block}
+#v.red{background:var(--red)}#v.amb{background:var(--amb);color:#1d1600}#v.grn{background:var(--grn)}
+</style>
+<div id="v" role="status"><div><b id="vt">Checklist not complete</b><span id="vs"></span></div></div>
+
+<script>{
+const $=i=>document.getElementById(i);
+const need=[['adult','Adult, 18 years or older','Under 18: alteplase may be considered with specialist input (COR 2b)'],
+['ct','CT or MRI done: no hemorrhage','Non-contrast CT is enough within 4.5 h. Do not delay for CTA or perfusion.'],
+['glu','Glucose checked','If below 50 or above 400 mg/dL, correct first. Treat if disabling deficits persist.'],
+['bp','BP below 185/110','Lower it before starting'],
+['talk','Risks and benefits discussed when feasible','See Counsel. Do not delay if consent is impossible.']];
+const abs=[['cthem','Hemorrhage on CT',''],['cthyp','Extensive clear hypodensity','Darker than normal white matter on the other side, and explains the symptoms'],
+['coag','Severe coagulopathy','Platelets <100,000/mm³, INR >1.7, aPTT >40 s or PT >15 s. Without recent warfarin or heparin, start before results; stop if they come back abnormal.'],
+['tbi','Moderate to severe head injury, under 14 days','Unconscious over 30 min with GCS under 13, or hemorrhage, contusion or skull fracture on imaging'],['ns','Brain or spine surgery, under 14 days',''],['sci','Acute spinal cord injury, within 3 months',''],
+['intra','Intra-axial brain tumor',''],['endo','Infective endocarditis','Known or suspected'],['aor','Aortic arch dissection','Known or suspected'],
+['aria','ARIA or amyloid immunotherapy','e.g. lecanemab, donanemab']];
+const rel=[['doac','DOAC within 48 h','Safety unknown. Weigh timing, renal function, severity and thrombectomy access.'],['isch','Ischemic stroke within 3 months',''],
+['ich','Previous intracranial hemorrhage','Higher risk with amyloid angiopathy; lower if the cause was modifiable'],['cmb','More than 10 known microbleeds','Usefulness uncertain, COR 2b (§4.6.1, p. e354)'],
+['surg','Major non-CNS surgery within 10 days','Surgical input'],['gi','GI or GU bleeding within 21 days','GI or urology input'],
+['trau14','Major non-CNS trauma within 14 days','Surgical input. Early copies of the guideline said 14 days to 3 months; AHA corrected this in July 2026.'],
+['tbi2','Moderate to severe head injury, 14 days to 3 months',''],['ns2','Brain or spine surgery, 14 days to 3 months',''],
+['art','Non-compressible arterial puncture within 7 days','e.g. subclavian'],['lp','Dural puncture within 7 days',''],
+['idis','Intracranial arterial dissection',''],['avm','Unruptured, untreated vascular malformation',''],
+['mi','STEMI: concurrent or within 3 months','Cardiology input'],['peri','Acute pericarditis','Cardiology input'],['thr','Left atrial or ventricular thrombus','Cardiology input'],
+['ca','Active systemic malignancy','Oncology input'],['preg','Pregnancy or postpartum','May be considered in moderate to severe stroke; obstetric input'],['frail','Pre-existing disability or frailty','']];
+const draw=(id,a)=>$(id).innerHTML=a.map(([k,t,s])=>`<label class="it" for="${id}-${k}"><input type="checkbox" id="${id}-${k}"><span><b>${t}</b>${s?`<small>${s}</small>`:''}</span></label>`).join('');
+draw('need',need);draw('abs',abs);draw('rel',rel);
+const bar=(c,l,n,m)=>`<div class="bar ${c}"><span>${l}</span><i style="width:${n/m*100}%"></i><strong>${n}%</strong></div>`;
+const O='Little or no disability',H='Symptomatic hemorrhage',D='Death by 90 days';
+const grp=(d,[l,a,b])=>`<p class="src" style="margin:8px 0 0">${l}</p>${bar(l.startsWith(O)?'t':'b',d,a,60)}${bar('','Control',b,60)}`;
+const block=([t,d,...g])=>`<div class="tr"><strong>${t}</strong>${g.map(x=>grp(d,x)).join('')}</div>`;
+$('main').innerHTML=[['Improvement','Alteplase',[O+', treated within 3 h',32.9,23.1],[O+', treated at 3–4.5 h',35.3,30.1]],['Brain hemorrhage','Alteplase',['Symptomatic, large bleed within 7 days',6.8,1.3],['Symptomatic, stricter SITS-MOST definition',3.7,.6],['Fatal within 7 days',2.7,.4]],['Death','Alteplase',['Any cause, by 90 days',17.9,16.5]]].map(block).join('');
+$('trials').innerHTML=[['WAKE-UP: unknown onset, MRI mismatch','Alteplase',[O,53.3,41.8],[H,2,.4],[D,4.1,1.2]],['EXTEND: 4.5–9 h or wake-up, perfusion','Alteplase',[O,35.4,29.5],[H,6.2,.9]],['TRACE-III: 4.5–24 h, LVO without EVT','TNK',[O,33,24.2],[H,3,.8],[D,13.3,13.1]]].map(block).join('')+'<p class="src">NEJM: <a href="https://doi.org/10.1056/NEJMoa1804355" style="color:inherit">WAKE-UP</a>, <a href="https://doi.org/10.1056/NEJMoa1813046" style="color:inherit">EXTEND</a>, <a href="https://doi.org/10.1056/NEJMoa2402980" style="color:inherit">TRACE-III</a>. The guideline cites the same outcome figures on p. e360.</p>';
+const notes={'':'',std:'COR 1. Treat as fast as possible.',mri:'COR 2a. DWI lesion under one-third of MCA territory and no marked FLAIR change.',perf:'COR 2a. Salvageable penumbra on automated perfusion imaging, not eligible for thrombectomy.',lvo:'COR 2b. Directed by someone with thrombolytic stroke expertise.',none:'No supported window in §4.6.1 or §4.6.3. Assess for thrombectomy.'};
+const blank=()=>({c:{},dis:'',win:'',lkw:'',at:0,wt:'',absr:false,relr:false});let S=blank();const KEY='ivt-check';
+// a time later than now means yesterday; the date is fixed at entry
+const stamp=v=>{const[h,m]=v.split(':').map(Number),d=new Date();d.setHours(h,m,0,0);if(d>Date.now())d.setDate(d.getDate()-1);return+d};
+const hm=x=>`${Math.floor(x/60)} h ${x%60} min`;
+function calc(){
+ const mins=S.at?Math.floor((Date.now()-S.at)/6e4):null;
+ if(mins==null)$('clock').textContent='Enter the time to see minutes left';
+ else{const by=new Date(S.at+270*6e4),day=new Date(S.at).toDateString()===new Date().toDateString()?'today':'yesterday or earlier';
+  $('clock').textContent=mins<=270?`${hm(mins)} elapsed. ${hm(270-mins)} left, treat by ${by.toTimeString().slice(0,5)}`:`${hm(mins)} elapsed (${day}). Past 4.5 h`;}
+ const ben=mins==null?'about 10 more have little or no disability if treated within 3 hours, or about 5 more between 3 and 4.5 hours':mins<=180?'about 10 more end up with little or no disability':'about 5 more end up with little or no disability';
+ $('say').textContent=mins>270||(S.win&&S.win!=='std')?'Outside the standard 4.5-hour window, use the imaging-selected trial figures below. The main danger is bleeding in the brain, which can be fatal.':`“This medicine dissolves the clot. For every 100 people treated, ${ben}. The main danger is bleeding in the brain: about 2 more in 100 die from it in the first week. By 3 months, overall deaths were not clearly different. The sooner we give it, the better the chance of recovery.”`;
+ const w=parseFloat(S.wt),ok=w>=20&&w<=300;
+ if(ok){const t=w<60?15:w<70?17.5:w<80?20:w<90?22.5:25,tot=Math.min(90,Math.round(w*9)/10),bo=Math.round(tot)/10,inf=Math.round((tot-bo)*10)/10;
+  $('tnk').textContent=t+' mg';$('tnkd').textContent=`${t/5} mL as a single push, for ${w} kg. Maximum 25 mg.`+(w<50?' Under 50 kg with an accurate weight, 1 kg band dosing (0.25 mg/kg) may be used: '+Math.round(w*25)/100+' mg.':'');
+  $('alt').textContent=tot+' mg';$('altd').textContent=`${bo} mg bolus over 1 min, then ${inf} mg over the rest of the 60 min. Maximum 90 mg.`;
+ }else{for(const i of['tnk','alt'])$(i).textContent='–';for(const i of['tnkd','altd'])$(i).textContent=S.wt?'Check the weight (20–300 kg)':'Enter weight above';}
+ const on=(p,a)=>a.filter(([k])=>S.c[p+'-'+k]).map(x=>x[1]),A=on('abs',abs),R=on('rel',rel);
+ const miss=[];if(!S.dis)miss.push('disabling deficit');if(!S.win)miss.push('treatment window');need.forEach(([k,t])=>S.c['need-'+k]||miss.push(t.split(':')[0].toLowerCase().replace(/^bp/,'BP').replace(/^ct or mri/,'CT or MRI')));
+ if(!S.absr)miss.push('absolute list');if(!S.relr)miss.push('relative list');
+ let c='',t,s;
+ if(A.length){c='red';t='Do not give: absolute contraindication';s=A.join('; ')}
+ else if(S.dis==='no'){c='red';t='IVT not recommended';s='Mild, non-disabling deficit (COR 3: no benefit)'}
+ else if(S.win==='none'){c='red';t='Outside treatment windows';s='Assess for thrombectomy'}
+ else if(S.win==='std'&&mins>270){c='red';t='Past 4.5 h';s='Last known well does not fit the window chosen. Recheck the time or choose an extended window.'}
+ else if(miss.length){t=`${miss.length} step${miss.length>1?'s':''} left`;s='Next: '+miss[0]+(R.length?`. Relative: ${R.join('; ')}`:'')}
+ else if(R.length){c='amb';t='Individualize: relative contraindication';s=R.join('; ')}
+ else if(S.win!=='std'){c='amb';t='Extended window: confirm imaging criteria';s=notes[S.win]}
+ else{c='grn';t='Checklist complete';s='No contraindication marked. Final decision is the treating physician’s.'}
+ $('v').className=c;$('vt').textContent=t;$('vs').textContent=s;
+}
+function paint(){document.querySelectorAll('.it input').forEach(e=>e.checked=!!S.c[e.id]);document.querySelectorAll('#dis button').forEach(b=>b.setAttribute('aria-pressed',S.dis===b.dataset.v));
+ $('win').value=S.win;$('winnote').textContent=notes[S.win];$('lkw').value=S.lkw;$('wt').value=S.wt;
+ $('absr').setAttribute('aria-pressed',S.absr);$('relr').setAttribute('aria-pressed',S.relr);calc()}
+const save=()=>{try{sessionStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+const go=()=>{save();paint()};
+document.addEventListener('change',e=>{const i=e.target;if(i.type==='checkbox'){S.c[i.id]=i.checked;if(i.checked&&i.id.startsWith('abs-'))S.absr=false;go()}else if(i.id==='win'){S.win=i.value;go()}});
+$('lkw').addEventListener('input',e=>{S.lkw=e.target.value;S.at=S.lkw?stamp(S.lkw):0;save();calc()});
+$('wt').addEventListener('input',e=>{S.wt=e.target.value;save();calc()});
+$('dis').addEventListener('click',e=>{const b=e.target.closest('button');if(b){S.dis=b.dataset.v;go()}});
+$('absr').addEventListener('click',()=>{if(!abs.some(([k])=>S.c['abs-'+k]))S.absr=!S.absr;go()});
+$('relr').addEventListener('click',()=>{S.relr=!S.relr;go()});
+let arm=0;$('reset').addEventListener('click',()=>{if(!arm){arm=setTimeout(()=>{arm=0;$('reset').textContent='Clear for next patient'},4000);$('reset').textContent='Tap again to clear everything';return}
+ clearTimeout(arm);arm=0;$('reset').textContent='Clear for next patient';S=blank();go();scrollTo(0,0)});
+const start=d=>{let o=d&&d.c?d:null;if(!o)try{o=JSON.parse(sessionStorage.getItem(KEY))}catch{}if(o&&o.c)S={...blank(),...o};paint()};
+paint();const hot=window.claude?.hot;hot?.snapshot?.(()=>S);hot?.ready?hot.ready(start):start(hot?.data);setInterval(calc,15000);
+const net=$('net');
+if('serviceWorker'in navigator&&location.protocol.startsWith('http')){net.textContent='Saving for offline use…';
+ navigator.serviceWorker.register('sw.js').then(()=>navigator.serviceWorker.ready).then(()=>net.textContent='Saved on this device. Works offline.').catch(()=>net.textContent='Not saved for offline use. Reload while online.');
+}else net.textContent='Offline saving is not available here';
+}</script></body></html>
